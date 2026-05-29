@@ -1,4 +1,4 @@
 role_title,required_skills,short_description,similarity_score
+Data Scientist,Python statistics machine learning data analysis SQL pandas,Analyzes data to build insights and predictive models.,0.6037671320086597
 AI Engineer,Python machine learning deep learning model deployment APIs,Builds and ships AI systems for real-world applications.,0.573237337529552
-Data Scientist,Python statistics machine learning data analysis SQL pandas,Analyzes data to build insights and predictive models.,0.43355373933347097
-Cloud Engineer,AWS Azure GCP networking virtualization cloud architecture,Designs and manages cloud-based infrastructure solutions.,0.15550666693989468
+Database Administrator,SQL database tuning backups replication performance optimization,Manages database systems and ensures availability and reliability.,0.15550666693989468
