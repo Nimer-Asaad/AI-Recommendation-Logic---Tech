@@ -1,0 +1,13 @@
+role_title,required_skills,short_description
+Data Scientist,Python statistics machine learning data analysis SQL pandas,Analyzes data to build insights and predictive models.
+AI Engineer,Python machine learning deep learning model deployment APIs,Builds and ships AI systems for real-world applications.
+Machine Learning Engineer,Python ML algorithms feature engineering model evaluation MLOps,Develops machine learning pipelines and scalable models.
+Backend Developer,Python Java Node.js REST APIs databases authentication,Builds server-side logic and application services.
+Frontend Developer,HTML CSS JavaScript React user experience responsive design,Creates interactive and responsive user interfaces.
+Full Stack Developer,JavaScript TypeScript React Node.js databases APIs,Works across both frontend and backend development.
+DevOps Engineer,CI/CD Docker Kubernetes cloud infrastructure automation monitoring,Automates deployment and maintains reliable systems.
+Cloud Engineer,AWS Azure GCP networking virtualization cloud architecture,Designs and manages cloud-based infrastructure solutions.
+Cybersecurity Analyst,network security threat detection incident response risk analysis,Protects systems by monitoring and responding to security threats.
+Database Administrator,SQL database tuning backups replication performance optimization,Manages database systems and ensures availability and reliability.
+Mobile App Developer,Flutter Kotlin Swift mobile UI APIs testing,Builds applications for Android and iOS devices.
+UI/UX Designer,wireframing prototyping Figma user research visual design,Designs intuitive user experiences and polished interfaces.
